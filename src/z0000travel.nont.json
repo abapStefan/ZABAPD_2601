@@ -1,0 +1,11 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "SAP Object Node Type Z0000TRAVEL",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "name": "Z0000TRAVEL",
+  "sapObjectType": "Z0000TRAVEL",
+  "rootNode": true
+}
